@@ -1,0 +1,67 @@
+#EXTM3U url-tvg="http://epg.51zmt.top:8000/e.xml"
+#EXTINF:-1 group-title="fashion",WORLD FASHION CHANNEL
+https://cdn.wfc.tv/cdn/stream-eng-1080p.m3u8
+#EXTINF:-1 group-title="fashion",FashionTV Paris L'Original
+https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/video_10801920_p_0.m3u8
+#EXTINF:-1 group-title="uhd",玄武湖公园 ｜江苏 南京
+https://gcalic.v.myalicdn.com/gc/xwh01_1/index.m3u8
+#EXTINF:-1 group-title="uhd",SOCHI LIVE HD
+https://serv30.vintera.tv/sochilive_site/sochi_stream/playlist.m3u8
+#EXTINF:-1 group-title="uhd",HOME 4K
+http://xdjrv5ys.russtv.net/iptv/UDUC2SK3FWFPT7/4002/index.m3u8
+#EXTINF:-1 group-title="uhd",Наша Сибирь 4K
+http://xdjrv5ys.russtv.net/iptv/UDUC2SK3FWFPT7/4003/index.m3u8
+#EXTINF:-1 group-title="uhd",LIBERTY BBC
+http://xdjrv5ys.russtv.net/iptv/UDUC2SK3FWFPT7/15108/index.m3u8
+#EXTINF:-1 group-title="uhd",LIBERTY аниме
+http://xdjrv5ys.russtv.net/iptv/UDUC2SK3FWFPT7/17029/index.m3u8
+#EXTINF:-1 group-title="uhd",tvg-name="LIBERTY МУЛЬТ 4K"
+http://xdjrv5ys.russtv.net/iptv/UDUC2SK3FWFPT7/18051/index.m3u8
+#EXTINF:-1 group-title="uhd",NATIONAL GEOGRAPHIC HD
+http://xdjrv5ys.russtv.net/iptv/UDUC2SK3FWFPT7/2416/index.m3u8
+#EXTINF:-1 group-title="uhd",NATIONAL GEOGRAPHIC WILD HD
+http://xdjrv5ys.russtv.net/iptv/UDUC2SK3FWFPT7/2415/index.m3u8
+#EXTINF:-1 group-title="uhd",animal planet HD
+http://xdjrv5ys.russtv.net/iptv/UDUC2SK3FWFPT7/9016/index.m3u8
+#EXTINF:-1 group-title="uhd",Discovery HD
+http://xdjrv5ys.russtv.net/iptv/UDUC2SK3FWFPT7/9011/index.m3u8
+#EXTINF:-1 group-title="uhd",Discovery Science
+http://xdjrv5ys.russtv.net/iptv/UDUC2SK3FWFPT7/9326/index.m3u8
+#EXTINF:-1 group-title="uhd",bon appétit
+https://bonappetit-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="global",AccuWeather Now
+https://amg00684-accuweatherinc-accuweather-ono-8kh8p.amagi.tv/ts-us-e2-n2/playlist/amg00684-accuweatherinc-accuweather-ono/cb543d1c726c648a9cd43664cef049a5f9431fde1d6988693eb5518975d10724d4efa89da914ac30578f6680255f314120369809a11f11afce7ba83e357978738388c33b99c5476ee78a74736eac7f1d56e00d13c03d285aedc43644c531bc720053cf0c6d5d3dc4fd2af5340d98d5158a7a2995adc361277d4a3cce0b0ca7f941a6fce64346de7eb5e74a1c9c7e16e7d45fce801fba9dd55ac8429b24f4419d8fa58dd016d18f966aaf53b5643bb44317e1e8f838543fccb8af5a7bf144264f0a50e2e3a0ea4f2883543124929de59e15329753eb5fec4e38a914900fa53d8f79a30aa69b20c8225a7b20335e94cc546429a9fde2f893ddbe0f0489c0c8e7091bb8e41d6248c76c9245415dc8a89b44dc915cfe3e44f4958b9f9f384a65bbe4a01a80395ad5a7858a5691d252634366160b855cedaa65d42cd371b0f4c240365869a2805cc88ad811652c1fc6c873d51012b7cf8490d7557be36e0f5fe420f45a062ce3072c44a57ca9a56d39b67143c5142deb5430b747fe9325e1e88eb65175e688870ad447db98269eb60ea066391925b6f127500c0c5ed8fc690035369210b49d9aaf274750acc4ccf8c14131486c440542d8b4951ff1eaef1a5d2eb33477304b4142a953ac2eb5666e0f21ce12d6de6c5595162d289cca1c5548639bcdf1ccc7f9f9048d3db4ebf82a242f5673b751527e8eb23671f04f5eaf4f5ce7af56214cf7fd9a84041daa4f/78/1920x1080_7619040/index.m3u8
+#EXTINF:-1 tvg-id="6140" group-title="global",Bloomberg
+https://liveprodusphoenixeast.akamaized.net/USPhx-HD/Channel-TX-USPhx-AWS-virginia-1/Source-USPhx-16k-1-s6lk2-BP-07-02-81ykIWnsMsg_live.m3u8
+#EXTINF:-1 group-title="global",Yahoo! Finance
+https://yahoo-samsung.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="6141" group-title="global",arirang
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
+#EXTINF:-1 group-title="global",日テレNEWS
+https://n24-cdn-live-x.ntv.co.jp/ch01/index_high.m3u8
+#EXTINF:-1 group-title="global",NHK WORLD-JAPAN
+https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1 group-title="global",Taiwan Plus
+https://fastly.live.brightcove.com/6385235869112/ap-northeast-1/6282251407001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaWU4OWZvLmVncmVzcy5pdjNqZDgiLCJhY2NvdW50X2lkIjoiNjI4MjI1MTQwNzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MjgyMjUxNDA3MDAxIl0sImp0aSI6IjYzODUyMzU4NjkxMTIifQ.4c-V1Ks3nBx9nRljtn5-jCNP_nLuWBbk-pw9BFWZfMQ/playlist-hls.m3u8
+#EXTINF:-1 tvg-id="730" group-title="global",DW
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/stream05/streamPlaylist.m3u8
+#EXTINF:-1 tvg-id="7183" group-title="global",aljazeera
+https://live-hls-web-aje-gcp.thehlive.com/AJE/index_12.m3u8
+#EXTINF:-1 group-title="global",NBT 2 HD
+https://cdn-edge-ott.prd.go.th/live_vlc/smil:c30f-97f7-c767-ca64-98aa.smil/playlist.m3u8
+#EXTINF:-1 group-title="global",Thai PBS
+https://thaipbs-live.cdn.byteark.com/live/playlist_1080p/index.m3u8
+#EXTINF:-1 group-title="russia",iz
+https://igi-hls.cdnvideo.ru/igi/igi_tcode/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="russia",Россия 1 HD
+http://xdjrv5ys.russtv.net/iptv/UDUC2SK3FWFPT7/2409/index.m3u8
+#EXTINF:-1 group-title="russia",БСТ HD
+http://xdjrv5ys.russtv.net/iptv/UDUC2SK3FWFPT7/9341/index.m3u8
+#EXTINF:-1 group-title="russia",СТС HD
+http://xdjrv5ys.russtv.net/iptv/UDUC2SK3FWFPT7/9000/index.m3u8
+#EXTINF:-1 group-title="russia",СТС Kids HD
+http://xdjrv5ys.russtv.net/iptv/UDUC2SK3FWFPT7/9063/index.m3u8
+#EXTINF:-1 group-title="russia",Мульт HD
+http://xdjrv5ys.russtv.net/iptv/UDUC2SK3FWFPT7/9037/index.m3u8
+#EXTINF:-1 group-title="russia",ПлюсПлюс HD
+http://xdjrv5ys.russtv.net/iptv/UDUC2SK3FWFPT7/6379/index.m3u8
